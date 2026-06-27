@@ -97,8 +97,4 @@ Through this project I gained experience with:
 
 ## Screenshot
 
-_Add a screenshot of the game here._
-
-```markdown
-![Snake Game Screenshot](snake-game.png)
-```
+<img width="500"  alt="snake_game" src="https://github.com/user-attachments/assets/8136cfbf-41b7-4310-8312-d905f28f7558" />
