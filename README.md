@@ -2,9 +2,8 @@
 
 A classic Snake game built with Python using the Turtle graphics library. Control the snake, collect food to grow longer, and avoid colliding with the walls or your own tail.
 
-## Screenshot
+<img width="606" height="638" alt="snake-game" src="https://github.com/user-attachments/assets/b234fa4f-51a9-4de2-94b0-86755890985a" />
 
-<img width="500"  alt="snake_game" src="https://github.com/user-attachments/assets/8136cfbf-41b7-4310-8312-d905f28f7558" />
 
 ## Features
 
