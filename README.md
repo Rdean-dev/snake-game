@@ -2,6 +2,10 @@
 
 A classic Snake game built with Python using the Turtle graphics library. Control the snake, collect food to grow longer, and avoid colliding with the walls or your own tail.
 
+## Screenshot
+
+<img width="500"  alt="snake_game" src="https://github.com/user-attachments/assets/8136cfbf-41b7-4310-8312-d905f28f7558" />
+
 ## Features
 
 - Classic Snake gameplay
@@ -42,7 +46,7 @@ Snake-Game/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/snake-game.git
+git clone https://github.com/Rdean-dev/snake-game.git
 ```
 
 2. Navigate to the project folder:
@@ -95,6 +99,3 @@ Through this project I gained experience with:
 - Sound effects and background music
 - Improved graphics and animations
 
-## Screenshot
-
-<img width="500"  alt="snake_game" src="https://github.com/user-attachments/assets/8136cfbf-41b7-4310-8312-d905f28f7558" />
